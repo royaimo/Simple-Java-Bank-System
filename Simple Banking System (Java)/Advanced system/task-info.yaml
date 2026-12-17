@@ -1,0 +1,14 @@
+type: edu
+files:
+  - name: src/banking/Main.java
+    visible: true
+    learner_created: false
+  - name: test/SimpleBankSystemTest.java
+    learner_created: false
+feedback_link: https://hyperskill.org/projects/93/stages/518/implement#comment
+status: Solved
+feedback:
+  message: Well done! You've finished the project. Select a new project on <a href="https://hyperskill.org/projects">Hyperskill</a>
+    to continue learning.
+  time: "Thu, 17 Dec 2026 09:45:23 UTC"
+record: -1
